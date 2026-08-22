@@ -3,9 +3,9 @@
 NIIMBOT label printer **desktop app** written in Rust, with an **HTTP server** so
 other devices (phones, tablets, other computers) can print via the network.
 
-A standalone re-implementation of the core functionality of
-[`examples/niimblue`](examples/niimblue) (the NiimBlue web app). The Node/Svelte
-app remains the protocol reference only — this project is an independent Rust
+A standalone re-implementation of the core functionality of the
+[NiimBlue web app](https://github.com/MultiMote/niimblue). The Node/Svelte app
+remains the protocol reference only — this project is an independent Rust
 implementation and does not share code with it.
 
 - Native desktop UI built with [GPUI](https://github.com/zed-industries/zed)
