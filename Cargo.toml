@@ -1,0 +1,37 @@
+[workspace]
+resolver = "3"
+members = ["crates/niimblue-core", "crates/niimblue-server", "crates/niimblue-ui"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "GPL-2.0-or-later"
+description = "NIIMBOT label printer desktop app with HTTP server, written in Rust (GPUI)"
+
+[package]
+name = "niimblue-rs"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description.workspace = true
+
+[[bin]]
+name = "niimblue-rs"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+env_logger = "0.11"
+gpui = "0.2.2"
+gpui-component = "0.5.1"
+gpui-component-assets = "0.5.1"
+log = "0.4"
+parking_lot = "0.12"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time"] }
+
+niimblue-core = { path = "crates/niimblue-core" }
+niimblue-server = { path = "crates/niimblue-server" }
+niimblue-ui = { path = "crates/niimblue-ui" }
+
+[profile.release]
+lto = "thin"
